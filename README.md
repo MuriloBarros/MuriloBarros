@@ -1,59 +1,80 @@
-<div id="header" align="center">
-  <img src="https://gifdb.com/images/high/animated-man-computer-coding-nae6mec378lsg1i3.gif" width="350"/>
-  <div id="badges">
-    
+<div align="center">
+
+# MuriloBarros
+
+### Web3 builder · Blockchain engineer · Developer relations & community leader
+
+[![GitHub followers](https://img.shields.io/github/followers/MuriloBarros?label=GitHub&style=flat-square)](https://github.com/MuriloBarros)
+
 </div>
-  <h1>
-  👋 Hi, I like MuriloBarros, God of Sun and Justice!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-</h1>
-  
+
+I build at the frontier of **blockchain infrastructure, privacy, cross-chain systems, and developer communities**. I'm an IIT Roorkee engineer with 5+ years in Web3—equally at home shipping prototypes, supporting ecosystems, and helping ambitious teams turn hackathon ideas into real products.
+
+> **Open to:** high-conviction Web3 collaborations, protocol engineering, DevRel, ecosystem growth, and meaningful open source.
+
+## At a glance
+
+- 🏆 **8+ global Web3 hackathon wins & grants** — including 1st place at TON Open League and ETHIndia 2024
+- 💸 **$20.5K+ in highlighted prizes and grants** across TON, Arbitrum, Stellar, Polkadot, Arweave, ETHGlobal, and ETHIndia
+- 🌐 **75K+ community audience** across X and LinkedIn; **7M+ X impressions** in a recent three-month period
+- 🇮🇳 **India Lead**, Midnight Network Nightforce Program
+- 🤝 **Wormhole Foundation Fellow** · **Superteam Talent Scout** · member of **Shipyard**
+
+## What I work on
+
+> Smart contracts & blockchain apps · Web3 protocol ecosystems · Privacy & ZK-adjacent systems
+>
+> Solana & EVM community building · Developer relations · Hackathons, workshops & education
+
 <p>
-- Full Stack Web/Web3 Developer with latest technologies
-🔭 A full stack web/web3 developer with 7 years experience in web development and 3 years experience in web3/blockchain development, using latest technologies, languages, frameworks and libraries in different areas, including frontend, backend, full stack and blockchain.
-
-⚡ I have participated in architecting, designing, developing and deploying many full stack web applications like this, decentralized applications(DAO, DEX, Defi, NFT) like this and blockchain networks like this.
-
-Here are my main skills/experiences in web/web3.
-
-HTML/CSS, JavaScript, TypeScript, PHP, Python, Ruby, Solidity, Golang, Rust
-Hardhat, Truffle
-Cosmos SDK, Cosmwasm, Solana
-Cadence, Flow
-React(Redux, Mobx, Context), Next.js, Blitz.js, Gatsby
-Vue(Vuex), Quasar, Vuetify, Nuxt.js
-Angular, RxJs
-GraphQL, REST API
-Node.js, Express.js, Koa.js, Nest.js
-Laravel, Django(DRF), Flask, Ruby on Rails
-Docker, Kubernetes, AWS, GCP
-MySQL, PostgreSQL, SQLite, SQL Server
-MongoDB, DynamoDB
-Elastic Search, Nginx, Redis, Memcache
-👯 I am looking to collaborate on web applications, decentralized applications, mainly open source projects.
+  <img src="https://skillicons.dev/icons?i=solidity,rust,ts,js,react,nodejs,mongodb,git,githubactions" alt="Blockchain and full-stack toolkit" />
 </p>
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original-wordmark.svg" title="vuejs" alt="vuejs" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/angularjs/angularjs-original-wordmark.svg" title="angularjs" alt="angularjs" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/django/django-plain.svg" title="django" alt="django" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/wordpress/wordpress-plain-wordmark.svg" title="wordpress" alt="wordpress" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/woocommerce/woocommerce-original-wordmark.svg" title="woocommerce" alt="woocommerce" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original-wordmark.svg" title="Spring" alt="Spring" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/gatsby/gatsby-original.svg" title="Gatsby"  alt="Gatsby" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
-  ---
 
-### :fire: My Stats :
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=mastercodercat&theme=dark&background=000000)](https://git.io/streak-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mastercodercat&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+## Selected recognition
+
+| Program | Outcome |
+| --- | --- |
+| TON Open League Hackathon | 🥇 1st place — $2,500 |
+| Arbitrum Stylus Blitz | Grant winner — $2,500 |
+| Stellar Builders Residency & Startup Camp | $10,000 in funding |
+| Polkadot Hacker House | 🥈 2nd place — $1,000 |
+| ETHIndia 2024 · Privacy Scaling Exploration | 🥇 1st place — $1,000 |
+| Arweave Hacker House | 🥉 3rd place — $2,000 |
+| ETHGlobal Buenos Aires | 4th place — $1,500 |
+
+## Ecosystem experience
+
+- **Blockchain Engineer** — Skatechain
+- **Growth Lead, Developer & DevRel** — Atheon Labs, San Francisco
+- **Growth Lead / Social & Community Manager** — Turbine Cash
+- **KOL & Content Creator** — Tunnl
+- Former ecosystem ambassador for **Avalanche, Alchemy, Arbitrum, and Akash Network**
+- **Web3 Maven** at Rise In; contributor to community-led Web3 events and hackathons
+- **Devconnect 2025 Scholar** — spent a month connecting with the Ethereum ecosystem in Argentina
+
+## Community is part of the product
+
+I mentor and judge builders at Rise In hackathons, Code Cubicles, Hack the Mountains, and Asset Merkle. I also host events that bring local developer communities closer to global protocols:
+
+- [Arbitrum Open House Gather — Delhi](https://luma.com/openhousegather-delhi)
+- [Akash Accelerate Watch Party — India](https://luma.com/9arpsmp5)
+- [AscendEX Bitcoin Pizza Party — Delhi](https://luma.com/lk6eoswb)
+
+## Builder journey
+
+- Mathematics & Computer Science engineering background at **IIT Roorkee**
+- School of Solana, Season 7 — **Ackee Blockchain**
+- Genesis cohort — **Rektoff Solana Rust Security Bootcamp**
+- Open-source contributor; participant in **Protocol Labs Dev Guild**, Timechain Summer of Code, and Social Summer of Code
+- PR Manager at **Cognizance**, IIT Roorkee's technical festival
+
+## Let's build
+
+If you're working on developer tools, privacy, cross-chain infrastructure, or the next great Web3 community, let's connect.
+
+<p>
+   ·
+   ·
+  <a href="https://farcaster.xyz/nakshatra">Farcaster</a> ·
+  
+</p>
